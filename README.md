@@ -26,7 +26,7 @@ devtools::install_github("robertwbuchkowski/soilfoodwebs@v2")
 This is a basic example analyzing the introductory food web:
 
 ``` r
-library(multnutFW)
+library(soilfoodwebs)
 
 # Decide if you want to correct the feeding preferences based on the biomass proportions:
 intro_comm = biomass_weight_preferences(intro_comm)

@@ -7,6 +7,6 @@
 # * https://testthat.r-lib.org/articles/special-files.html
 
 library(testthat)
-library(multnutFW)
+library(soilfoodwebs)
 
-test_check("multnutFW")
+test_check("soilfoodwebs")
