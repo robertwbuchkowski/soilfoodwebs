@@ -1,8 +1,13 @@
 Package: soilfoodwebs
 Type: Package
 Title: Soil Food Web Analysis
-Version: 1.0.2
-Authors@R: c(person("Robert","Buchkowski", email = "robert.buchkowski@gmail.com",role = c("aut", "cre", "cph")),person("Zoë", "Lindo",role = c("aut")),person("Carlos", "Barreto",role = c("aut")))
+Version: 1.9.0.9000
+Authors@R: c(
+    person("Robert", "Buchkowski", email = "robert.buchkowski@gmail.com",
+           role = c("aut", "cre", "cph")),
+    person("Zoë", "Lindo", role = "aut"),
+    person("Carlos", "Barreto", role = "aut")
+    )
 Maintainer: Robert Buchkowski <robert.buchkowski@gmail.com>
 Description: Analyzing soil food webs or any food web measured at equilibrium. The package
   calculates carbon and nitrogen fluxes and stability properties using methods
@@ -15,20 +20,20 @@ Description: Analyzing soil food webs or any food web measured at equilibrium. T
 License: GPL-3
 Encoding: UTF-8
 LazyData: true
-RoxygenNote: 7.3.1
 Imports:
-  stringr (>= 1.4.0),
-  diagram (>= 1.6.5),
-  graphics (>= 4.1.0),
   quadprog (>= 1.5-8),
   lpSolve (>= 5.6.15),
-  rootSolve (>= 1.8.2.2),
-  deSolve (>= 1.28)
+  stats,
+  stringr (>= 1.5.1),
+  diagram (>= 1.6.5),
+  deSolve (>= 1.40),
+  graphics
 Depends: 
-    R (>= 2.10)
+    R (>= 4.1.0)
 Suggests: 
     rmarkdown,
     knitr,
+    tibble,
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
-VignetteBuilder: knitr
+Config/roxygen2/version: 8.1.2
